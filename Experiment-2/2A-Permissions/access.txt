@@ -1,1 +1,1 @@
-Permission demo
+Permission demonstration
